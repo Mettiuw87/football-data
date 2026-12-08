@@ -5,7 +5,7 @@ Football datasets covering 2016–2026, built to analyse match patterns and the 
 ## Leagues
 
 - Serie A — Italy
-- Serie B — Italy, from 2016/17
+- Serie B — Italy
 - Premier League — England
 - Championship — England
 - Bundesliga — Germany
