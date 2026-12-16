@@ -2,6 +2,8 @@
 
 Football datasets covering 2016–2026, built to analyse match patterns and the timing of goals.
 
+**Last updated:** 16 December 2026
+
 ## Leagues
 
 - Serie A — Italy
